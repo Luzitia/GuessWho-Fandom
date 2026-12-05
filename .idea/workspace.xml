@@ -4,19 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="781218b1-41ed-4db1-87a4-fe0e28d97cee" name="Changes" comment="online?">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/characters.js" beforeDir="false" afterPath="$PROJECT_DIR$/characters.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/img/aether.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/img/aether.jpg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/img/alyosha.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/img/alyosha.jpg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/img/danica.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/img/danica.jpg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/img/illuga.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/img/illuga.jpg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/img/mitya.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/img/mitya.jpg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/img/prune.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/img/prune.jpg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/img/varka.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/img/varka.jpg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/img/vesna.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/img/vesna.jpg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/img/vodyanitsa.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/img/vodyanitsa.jpg" afterDir="false" />
-    </list>
+    <list default="true" id="781218b1-41ed-4db1-87a4-fe0e28d97cee" name="Changes" comment="extra character" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -211,7 +199,7 @@
       <workItem from="1783608120007" duration="1195000" />
       <workItem from="1783680131959" duration="109000" />
       <workItem from="1783680419809" duration="699000" />
-      <workItem from="1796505826783" duration="3985000" />
+      <workItem from="1796505826783" duration="4303000" />
     </task>
     <task id="LOCAL-00015" summary="bilder genshin">
       <option name="closed" value="true" />
@@ -261,7 +249,15 @@
       <option name="project" value="LOCAL" />
       <updated>1783608263441</updated>
     </task>
-    <option name="localTasksCounter" value="21" />
+    <task id="LOCAL-00021" summary="extra character">
+      <option name="closed" value="true" />
+      <created>1796510119533</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1796510119533</updated>
+    </task>
+    <option name="localTasksCounter" value="22" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -278,6 +274,7 @@
     <MESSAGE value="bilder genshin" />
     <MESSAGE value="genshin fertig, board größer" />
     <MESSAGE value="online?" />
-    <option name="LAST_COMMIT_MESSAGE" value="online?" />
+    <MESSAGE value="extra character" />
+    <option name="LAST_COMMIT_MESSAGE" value="extra character" />
   </component>
 </project>
