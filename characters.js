@@ -62,7 +62,7 @@ const CHARACTER_POOLS = {
         { id: "genshin_keqing", name: "Keqing", img: "img/keqing.jpg" },
         { id: "genshin_qiqi", name: "Qiqi", img: "img/qiqi.jpg" },
         { id: "genshin_chongyun", name: "Chongyun", img: "img/chongyun.jpg" },
-        { id: "genshin_xingqiu", name: "Xingqiu", img: "img/xingqiu.jpg" },
+        { id: "genshin_xingqiu", name: "Xingqiu", img: "img/xing.jpg" },
         { id: "genshin_xiangling", name: "Xiangling", img: "img/xiangling.jpg" },
         { id: "genshin_ningguang", name: "Ningguang", img: "img/ningguang.jpg" },
         { id: "genshin_mona", name: "Mona", img: "img/mona.jpg" },
