@@ -5,6 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="781218b1-41ed-4db1-87a4-fe0e28d97cee" name="Changes" comment="xingqiu">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/characters.js" beforeDir="false" afterPath="$PROJECT_DIR$/characters.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -204,7 +205,7 @@
       <workItem from="1796505826783" duration="4409000" />
       <workItem from="1796510287469" duration="1204000" />
       <workItem from="1796572056525" duration="6488000" />
-      <workItem from="1796585073574" duration="309000" />
+      <workItem from="1796585073574" duration="993000" />
     </task>
     <task id="LOCAL-00015" summary="bilder genshin">
       <option name="closed" value="true" />
@@ -294,7 +295,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796585235260</updated>
     </task>
-    <option name="localTasksCounter" value="26" />
+    <task id="LOCAL-00026" summary="xingqiu">
+      <option name="closed" value="true" />
+      <created>1796585672293</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1796585672293</updated>
+    </task>
+    <task id="LOCAL-00027" summary="xingqiu">
+      <option name="closed" value="true" />
+      <created>1796585701348</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1796585701348</updated>
+    </task>
+    <option name="localTasksCounter" value="28" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
