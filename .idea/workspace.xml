@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="781218b1-41ed-4db1-87a4-fe0e28d97cee" name="Changes" comment="xingqiu">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/characters.js" beforeDir="false" afterPath="$PROJECT_DIR$/characters.js" afterDir="false" />
-    </list>
+    <list default="true" id="781218b1-41ed-4db1-87a4-fe0e28d97cee" name="Changes" comment="mllb x genhsin probelem" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -205,7 +202,7 @@
       <workItem from="1796505826783" duration="4409000" />
       <workItem from="1796510287469" duration="1204000" />
       <workItem from="1796572056525" duration="6488000" />
-      <workItem from="1796585073574" duration="993000" />
+      <workItem from="1796585073574" duration="1473000" />
     </task>
     <task id="LOCAL-00015" summary="bilder genshin">
       <option name="closed" value="true" />
@@ -311,7 +308,31 @@
       <option name="project" value="LOCAL" />
       <updated>1796585701348</updated>
     </task>
-    <option name="localTasksCounter" value="28" />
+    <task id="LOCAL-00028" summary="mllb x genhsin probelem">
+      <option name="closed" value="true" />
+      <created>1796586147485</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1796586147485</updated>
+    </task>
+    <task id="LOCAL-00029" summary="mllb x genhsin probelem">
+      <option name="closed" value="true" />
+      <created>1796586210200</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1796586210200</updated>
+    </task>
+    <task id="LOCAL-00030" summary="mllb x genhsin probelem">
+      <option name="closed" value="true" />
+      <created>1796586303748</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1796586303748</updated>
+    </task>
+    <option name="localTasksCounter" value="31" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -331,6 +352,7 @@
     <MESSAGE value="extra character" />
     <MESSAGE value="mlbb add" />
     <MESSAGE value="xingqiu" />
-    <option name="LAST_COMMIT_MESSAGE" value="xingqiu" />
+    <MESSAGE value="mllb x genhsin probelem" />
+    <option name="LAST_COMMIT_MESSAGE" value="mllb x genhsin probelem" />
   </component>
 </project>

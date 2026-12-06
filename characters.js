@@ -176,7 +176,7 @@ const CHARACTER_POOLS = {
         { id: "genshin_lohen", name: "Lohen", img: "img/lohen.jpg" },
         { id: "genshin_nicole", name: "Nicole", img: "img/nicole.jpg" },
         { id: "genshin_sandrone", name: "Sandrone", img: "img/sandrone.jpg" },
-        { id: "genshin_alice", name: "Alice", img: "img/alice.jpg" },
+        { id: "genshin_alice", name: "Alice", img: "img/alic.jpg" },
         { id: "genshin_alyosha", name: "Alyosha", img: "img/alyosha.jpg" },
         { id: "genshin_capitano", name: "Capitano", img: "img/capitano.jpg" },
         { id: "genshin_dainsleif", name: "Dainsleif", img: "img/dainsleif.jpg" },
